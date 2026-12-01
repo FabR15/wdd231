@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Catálogo de Camisas | Fabets Sports</title>
+    <meta name="description" content="Consulte camisas de clubes e seleções, pesquise modelos e salve seus favoritos.">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Fabio Rocha da Silva">
+    <meta property="og:site_name" content="Fabets Sports">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Catálogo de Camisas | Fabets Sports">
+    <meta property="og:description" content="Consulte camisas de clubes e seleções, pesquise modelos e salve seus favoritos.">
+    <meta property="og:image" content="imagens/favicon.svg">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Fabets Sports - Página inicial">
+            <span class="brand-mark">F</span><span>FABETS <strong>SPORTS</strong></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+        <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+            <a href="index.html" data-page="index">Início</a>
+            <a href="camisas.html" data-page="camisas">Camisas</a>
+            <a href="curiosidades.html" data-page="curiosidades">Curiosidades</a>
+            <a href="formulario.html" data-page="formulario">Contato</a>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="container">
+
+        <section class="page-intro">
+            <p class="eyebrow">CATÁLOGO FABETS</p><h1>Encontre sua camisa</h1>
+            <p>Explore modelos de clubes e seleções. Use a busca e os filtros para encontrar seu favorito.</p>
+        </section>
+        <section class="catalog-tools" aria-label="Ferramentas do catálogo">
+            <label for="search-shirts">Buscar camisa ou clube</label>
+            <input id="search-shirts" type="search" placeholder="Ex.: Flamengo, Brasil..." autocomplete="off">
+            <label for="category-filter">Categoria</label>
+            <select id="category-filter"><option value="todos">Todas</option><option value="Mandante">Clubes</option><option value="Seleção">Seleções</option></select>
+            <p id="results-count" class="results-count" aria-live="polite">Carregando catálogo...</p>
+        </section>
+        <section id="shirts-grid" class="product-grid" aria-label="Catálogo de camisas">
+            <p>Carregando camisas...</p>
+        </section>
+        <dialog id="shirt-dialog" class="shirt-dialog" aria-labelledby="dialog-title">
+            <button class="dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+            <div id="dialog-content"></div>
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+        <p><strong>Fabets Sports</strong> — Universo do Futebol</p>
+        <p><a href="atribuicoes.html">Atribuições e fontes</a> · <a href="formulario.html">Fale conosco</a></p>
+        <p>Projeto acadêmico WDD231 · <span id="current-year"></span></p>
+        <p><a href="#" aria-label="Link para o vídeo de demonstração (adicione seu vídeo publicado)">Vídeo de demonstração: adicionar link após publicar</a></p>
+    </footer>
+    <script type="module" src="scripts/main.js"></script>
+
+<script type="module" src="scripts/camisas.js"></script>
+</body>
+</html>
