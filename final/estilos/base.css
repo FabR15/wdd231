@@ -1,0 +1,94 @@
+
+:root {
+    --ink: #111827;
+    --muted: #64748b;
+    --green: #16a34a;
+    --green-dark: #087b35;
+    --green-light: #dcfce7;
+    --paper: #ffffff;
+    --soft: #f5f7f6;
+    --line: #e2e8e5;
+    --accent: #ecfdf3;
+    --shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    --shadow-hover: 0 18px 40px rgba(15, 23, 42, 0.12);
+    --radius: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--green-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f0b429;
+    outline-offset: 4px;
+}
+
+::selection {
+    background: var(--green-light);
+    color: var(--ink);
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 1rem;
+    background: #fff;
+    padding: 0.7rem;
+    z-index: 20;
+}
+
+.skip-link:focus {
+    left: 1rem;
+}
+
+.container {
+    width: min(1200px, calc(100% - 2rem));
+    margin: 0 auto;
+    min-height: auto;
+    flex: 1;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    margin: 0.2rem 0 0.8rem;
+}
+
+.site-footer {
+    margin-top: auto;
+}
