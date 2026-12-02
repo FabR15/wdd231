@@ -951,3 +951,21 @@ h2 {
         transition-duration: 0.01ms !important;
     }
 }
+
+.callout {
+    background: #075b2a;
+    color: #ffffff;
+}
+
+.callout .eyebrow {
+    color: #ffffff;
+}
+
+.callout p:not(.eyebrow) {
+    color: #ffffff;
+}
+
+.hero-art {
+    background: #087b35;
+    color: #ffffff;
+}
